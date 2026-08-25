@@ -1,0 +1,175 @@
+/* ==========================================================================
+   Contact Component Styles
+   ========================================================================== */
+
+.contact-section {
+  position: relative;
+  background-color: #0c0c0e;
+  padding: 6rem 2rem;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 4.5rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left Info Content Blocks */
+.contact-subtitle {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ff5e3a;
+  margin-bottom: 0.75rem;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 1.25rem 0;
+  letter-spacing: -0.5px;
+}
+
+.contact-description {
+  font-size: 1.05rem;
+  color: #a0a0a1;
+  line-height: 1.6;
+  margin: 0 0 2.5rem 0;
+}
+
+.contact-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.channel-item {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.channel-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #16161a;
+  color: #a0a0a1;
+  font-size: 1.1rem;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.channel-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.channel-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #4a4a4c;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.channel-link {
+  font-size: 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.channel-link:hover {
+  color: #ff5e3a;
+}
+
+.channel-text {
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+/* Right Input Form Architecture Card Blocks */
+.contact-form-block {
+  background-color: #16161a;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.form-group-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-field-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #a0a0a1;
+}
+
+.form-input-control {
+  background-color: #0c0c0e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.form-input-control:focus {
+  border-color: #ff5e3a;
+  box-shadow: 0 0 0 1px #ff5e3a;
+}
+
+.form-textarea-control {
+  resize: none;
+}
+
+/* High-Contrast Interactive CTA Submission Trigger Buttons */
+.btn-form-submit {
+  background-color: #ff5e3a;
+  color: #ffffff;
+  border: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 15px rgba(255, 94, 58, 0.2);
+}
+
+.btn-form-submit:hover {
+  background-color: #ffffff;
+  color: #0c0c0e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.15);
+}

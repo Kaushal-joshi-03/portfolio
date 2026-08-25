@@ -1,0 +1,171 @@
+/* ==========================================================================
+   Projects Component Styles
+   ========================================================================== */
+
+.projects-section {
+  position: relative;
+  background-color: #0c0c0e;
+  padding: 6rem 2rem;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Header Typography */
+.projects-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.projects-subtitle {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ff5e3a;
+  margin-bottom: 0.75rem;
+}
+
+.projects-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* Asymmetric 2-Column Product Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+.project-card {
+  background-color: #16161a;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 94, 58, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Layout Image Frame Configurations */
+.project-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  background-color: #1c1c21;
+  overflow: hidden;
+}
+
+.project-card-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3.5rem;
+  color: #2b2b33;
+  background: radial-gradient(circle at center, #1c1c21 0%, #16161a 100%);
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-card-image-placeholder {
+  transform: scale(1.04);
+}
+
+/* Content & Label Processing Block */
+.project-card-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.project-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.project-tag-pill {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #a0a0a1;
+  background-color: rgba(255, 255, 255, 0.04);
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.project-card-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 0.75rem 0;
+}
+
+.project-card-description {
+  font-size: 0.95rem;
+  color: #a0a0a1;
+  line-height: 1.6;
+  margin: 0 0 2rem 0;
+  flex-grow: 1;
+}
+
+/* Split Button Execution Links */
+.project-card-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-project-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ffffff;
+  color: #0c0c0e;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-project-primary:hover {
+  background-color: #ff5e3a;
+  color: #ffffff;
+}
+
+.btn-project-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-project-secondary:hover {
+  border-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.03);
+}

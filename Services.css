@@ -1,0 +1,95 @@
+/* ==========================================================================
+   Services Component Styles
+   ========================================================================== */
+
+.services-section {
+  position: relative;
+  background-color: #0c0c0e;
+  padding: 6rem 2rem;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Central Header Copy Layout */
+.services-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.services-subtitle {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ff5e3a;
+  margin-bottom: 0.75rem;
+}
+
+.services-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* Responsive Fluid Layout Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/* Premium Adaptive Card Containers */
+.service-card {
+  background-color: #16161a;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  background-color: #1a1a20;
+  border-color: rgba(255, 94, 58, 0.2);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Ambient Icon Box Elements */
+.service-card-icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: rgba(255, 94, 58, 0.06);
+  border-radius: 10px;
+  color: #ff5e3a;
+  font-size: 1.25rem;
+  margin-bottom: 1.75rem;
+  transition: all 0.4s ease;
+}
+
+.service-card:hover .service-card-icon-box {
+  background-color: #ff5e3a;
+  color: #121212;
+  box-shadow: 0 4px 15px rgba(255, 94, 58, 0.4);
+}
+
+.service-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1rem 0;
+}
+
+.service-card-description {
+  font-size: 0.95rem;
+  color: #a0a0a1;
+  line-height: 1.6;
+  margin: 0;
+}

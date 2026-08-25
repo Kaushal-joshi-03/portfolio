@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Navbar Component Styles
+   ========================================================================== */
+
+.navbar-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: transparent;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  border-bottom: 1px solid transparent;
+}
+
+/* Scrolled Premium Floating Glassmorphism State */
+.navbar-header--scrolled {
+  background-color: rgba(18, 18, 18, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Typography & Logo */
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  transition: opacity 0.3s ease;
+}
+
+.navbar-logo:hover {
+  opacity: 0.9;
+}
+
+.logo-accent {
+  color: #ff5e3a; /* Vibrant premium orange accent */
+}
+
+/* Desktop Menu Layout */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 2.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-link {
+  color: #a0a0a1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+  position: relative;
+  padding: 0.25rem 0;
+}
+
+.navbar-link:hover {
+  color: #ffffff;
+}
+
+/* Subtle Interactive Indicator Line */
+.navbar-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ff5e3a;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.navbar-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Resume CTA Button Layout */
+.navbar-resume-btn {
+  display: inline-block;
+  color: #ff5e3a;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.6rem 1.25rem;
+  border: 1.5px solid #ff5e3a;
+  border-radius: 50px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.navbar-resume-btn:hover {
+  background-color: #ff5e3a;
+  color: #121212;
+  box-shadow: 0 4px 15px rgba(255, 94, 58, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Mobile Toggle Hamburger Button Styles */
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+
+.navbar-toggle .bar {
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger Animations on Open State */
+.navbar-toggle--active .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.navbar-toggle--active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar-toggle--active .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}

@@ -1,0 +1,170 @@
+/* ==========================================================================
+   About Component Styles
+   ========================================================================== */
+
+.about-section {
+  position: relative;
+  background-color: #0c0c0e;
+  padding: 6rem 2rem;
+  overflow: hidden;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 5rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left Column Graphic Layout Styles */
+.about-graphic-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image-frame {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  height: 420px;
+  background-color: #16161a;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+  z-index: 2;
+}
+
+.about-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(255, 94, 58, 0.02), rgba(12, 12, 14, 0.4));
+  pointer-events: none;
+}
+
+.about-graphic-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5rem;
+  color: #22222a;
+  background: radial-gradient(circle at center, #1c1c21 0%, #16161a 100%);
+}
+
+.about-accent-glow {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 94, 58, 0.03);
+  border-radius: 20px;
+  z-index: 1;
+  pointer-events: none;
+  filter: blur(20px);
+}
+
+/* Right Column Text Content Styles */
+.about-pre-title {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ff5e3a;
+  margin-bottom: 0.75rem;
+}
+
+.about-main-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.about-paragraph {
+  font-size: 1.05rem;
+  color: #a0a0a1;
+  line-height: 1.6;
+  margin: 0 0 1.25rem 0;
+}
+
+/* Info Grid Architecture */
+.about-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin: 2rem 0 2.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 2rem;
+}
+
+.info-grid-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.info-item-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  min-width: 140px;
+}
+
+.info-item-value {
+  font-size: 0.95rem;
+  color: #a0a0a1;
+}
+
+/* Premium Primary CTA Container Styles */
+.about-action-wrapper {
+  display: block;
+}
+
+.btn-about-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #ffffff;
+  color: #0c0c0e;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-about-cv:hover {
+  background-color: #ff5e3a;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 94, 58, 0.25);
+}
+
+.download-icon {
+  font-size: 0.9rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-about-cv:hover .download-icon {
+  transform: translateY(1px);
+}
+.about-profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Stretch hone se bachayega */
+  object-position: center; /* Face ko center par rakhega */
+  display: block;
+}
